@@ -1,4 +1,10 @@
 
+## [0.2.3](https://github.com/QaidVoid/compak/compare/v0.2.2...v0.2.3) - 2026-12-09
+
+### Other
+
+- *(deps)* Upgrade dependencies - ([868b83e](https://github.com/QaidVoid/compak/commit/868b83e24b066b5dfc30311fb92862b806a75c37))
+
 ## [0.2.2](https://github.com/QaidVoid/compak/compare/v0.2.1...v0.2.2) - 2026-10-19
 
 ### Added
